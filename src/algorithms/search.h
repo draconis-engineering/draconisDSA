@@ -21,7 +21,7 @@
 
 #include <stddef.h>
 
-#include "shared/shared.h"
+#include "../shared/shared.h"
 
 /**
  * @brief Find `target` by walking the array from front to back.

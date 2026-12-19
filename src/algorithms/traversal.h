@@ -22,7 +22,7 @@
 #include <stdbool.h>
 #include <stddef.h>
 
-#include "graph/graph.h"
+#include "../graph/graph.h"
 
 /**
  * @brief Callback that a traversal calls for every node it reaches.

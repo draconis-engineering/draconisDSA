@@ -18,7 +18,7 @@
 
 #include "traversal.h"
 
-#include "heap/heap.h"
+#include "../heap/heap.h"
 
 #include <limits.h>
 #include <stdio.h>
